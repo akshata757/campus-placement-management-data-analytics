@@ -1,0 +1,3 @@
+- Developed a Campus Placement Management system to manage student profiles, company details, interview schedules, and placement outcomes.
+- Integrated data analytics to report placement trends, student performance metrics, and company preferences to inform placement strategy.
+- Packaged the system with an importable SQL schema and installation instructions for one-click local setup (XAMPP).

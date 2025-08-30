@@ -1,0 +1,25 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs & cache
+*.log
+cache/
+storage/
+tmp/
+
+# Node / Composer
+node_modules/
+vendor/
+
+# Environment files
+.env
+*.env
+
+# Uploads / generated
+uploads/
+public/uploads/
